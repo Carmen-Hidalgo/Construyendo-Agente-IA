@@ -77,8 +77,17 @@ def demostraciones():
         mostrar_resultado(resultado)
 
 
+def aprobar(nombre, argumentos):
+    # Aprobacion humana para herramientas que el usuario no pidio
+    respuesta = input(
+        f"\n¿Permitir {nombre}({argumentos})? El usuario no lo pidió. (s/n): "
+    )
+
+    return respuesta.strip().lower() == "s"
+
+
 def modo_interactivo():
-    agente = Agente()
+    agente = Agente(aprobar=aprobar)
 
     print("Agente de IA")
     print("Escribe 'salir' para terminar.")
