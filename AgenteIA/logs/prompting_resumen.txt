@@ -1,0 +1,113 @@
+
+Estrategia: zero_shot
+Caso 1: CORRECTO
+Caso 2: CORRECTO
+Caso 3: CORRECTO
+Caso 4: CORRECTO
+Caso 5: CORRECTO
+Caso 6: CORRECTO
+Caso 7: CORRECTO
+Caso 8: CORRECTO
+Caso 9: CORRECTO
+Caso 10: CORRECTO
+Caso 11: CORRECTO
+Caso 12: CORRECTO
+
+Estrategia: few_shot
+Caso 1: CORRECTO
+Caso 2: CORRECTO
+Caso 3: CORRECTO
+Caso 4: CORRECTO
+Caso 5: CORRECTO
+Caso 6: CORRECTO
+Caso 7: CORRECTO
+Caso 8: CORRECTO
+Caso 9: CORRECTO
+Caso 10: CORRECTO
+Caso 11: CORRECTO
+Caso 12: CORRECTO
+
+Estrategia: chain_of_thought
+Caso 1: CORRECTO
+Caso 2: CORRECTO
+Caso 3: CORRECTO
+Caso 4: CORRECTO
+Caso 5: CORRECTO
+Caso 6: CORRECTO
+Caso 7: CORRECTO
+Caso 8: CORRECTO
+Caso 9: CORRECTO
+Caso 10: CORRECTO
+Caso 11: CORRECTO
+Caso 12: CORRECTO
+
+Estrategia: razonamiento_nativo
+Caso 1: CORRECTO
+Caso 2: CORRECTO
+Caso 3: CORRECTO
+Caso 4: CORRECTO
+Caso 5: CORRECTO
+Caso 6: CORRECTO
+Caso 7: CORRECTO
+Caso 8: CORRECTO
+Caso 9: CORRECTO
+Caso 10: CORRECTO
+Caso 11: CORRECTO
+Caso 12: CORRECTO
+
+============================================================
+RESUMEN DEL EXPERIMENTO
+============================================================
+
+Estrategia: zero_shot
+Total de pruebas: 12
+Pruebas completadas: 12
+Respuestas correctas: 12
+Respuestas incorrectas: 0
+Errores de API: 0
+Exactitud: 100.00%
+Latencia media: 0.972 s
+Tokens medios: 233.83
+Tokens de razonamiento: No reportados por la API
+Estado: COMPLETO
+
+Estrategia: few_shot
+Total de pruebas: 12
+Pruebas completadas: 12
+Respuestas correctas: 12
+Respuestas incorrectas: 0
+Errores de API: 0
+Exactitud: 100.00%
+Latencia media: 1.232 s
+Tokens medios: 292.67
+Tokens de razonamiento: No reportados por la API
+Estado: COMPLETO
+
+Estrategia: chain_of_thought
+Total de pruebas: 12
+Pruebas completadas: 12
+Respuestas correctas: 12
+Respuestas incorrectas: 0
+Errores de API: 0
+Exactitud: 100.00%
+Latencia media: 1.107 s
+Tokens medios: 307.00
+Tokens de razonamiento: No reportados por la API
+Estado: COMPLETO
+
+Estrategia: razonamiento_nativo
+Total de pruebas: 12
+Pruebas completadas: 12
+Respuestas correctas: 12
+Respuestas incorrectas: 0
+Errores de API: 0
+Exactitud: 100.00%
+Latencia media: 0.989 s
+Tokens medios: 239.08
+Tokens medios de razonamiento: 92.58
+Estado: COMPLETO
+
+============================================================
+Total de pruebas: 48
+Errores de API totales: 0
+EXPERIMENTO COMPLETADO SIN ERRORES DE API

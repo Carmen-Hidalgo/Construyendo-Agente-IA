@@ -1,0 +1,100 @@
+
+Demostración 1: Calculadora
+Consulta: Calcula la raíz cuadrada de 144 multiplicada por 5. Usa la calculadora.
+
+============================================================
+
+Iteración: 1
+Tokens: 436
+Latencia: 0.7177576270005375
+Herramienta: calculadora
+Argumentos: {'expresion': 'sqrt(144) * 5'}
+Observación: {'status': 'ok', 'resultado': 60.0}
+
+Iteración: 2
+Tokens: 517
+Latencia: 0.48631877899970277
+
+Respuesta final:
+La raíz cuadrada de 144 es 12, y al multiplicarla por 5 obtenemos:
+
+\[
+\sqrt{144} \times 5 = 12 \times 5 = 60
+\]
+
+El resultado es **60**.
+
+Métricas:
+Pasos: 2
+Tokens: 953
+Latencia: 1.211 segundos
+Motivo de parada: respuesta_final
+Log: logs/5e4535d8c06b43dfbf2e207a267e3a85.jsonl
+============================================================
+
+Demostración 2: Lectura de archivos
+Consulta: Lee el archivo notas.txt e indica el nombre del personaje y lo que estaba haciendo.
+
+============================================================
+
+Iteración: 1
+Tokens: 493
+Latencia: 0.5000218989989662
+Herramienta: leer_archivo
+Argumentos: {'ruta': 'notas.txt'}
+Observación: {'status': 'ok', 'resultado': 'Cada noche, Mateo encendía la vieja linterna de latón en el mirador del pueblo. No era un faro junto al mar, sino un poste solitario en la cima de una colina donde la niebla solía borrar los caminos.\nUna tarde de lluvia espesa, un viajero cansado llegó empapado y preguntó por qué seguía allí si casi nadie cruzaba la colina. Mateo sonrió y señaló un punto lejano entre los árboles: una luz tenue respondía desde el valle.\n—No ilumino todo el bosque —dijo Mateo—. Solo muestro que el camino existe. A veces, saber que alguien espera basta para no dar media vuelta.\nEl viajero descansó unos minutos, ajustó su mochila y retomó la marcha con paso firme, guiado por aquella pequeña llama.\n'}
+
+Iteración: 2
+Tokens: 734
+Latencia: 0.411632521001593
+
+Respuesta final:
+El personaje es **Mateo**.  
+En el texto se describe que **Mateo estaba encendiendo la vieja linterna de latón en el mirador del pueblo** cada noche.
+
+Métricas:
+Pasos: 2
+Tokens: 1227
+Latencia: 0.917 segundos
+Motivo de parada: respuesta_final
+Log: logs/d57b45e7819043c9984d6026370c9d15.jsonl
+============================================================
+
+Demostración 3: Encadenamiento
+Consulta: Consulta cuántos días faltan hasta el 31 de diciembre y calcula la raíz cuadrada de esa cantidad de días.
+
+============================================================
+
+Iteración: 1
+Tokens: 453
+Latencia: 0.3839382329970249
+Herramienta: fecha_hora
+Argumentos: {}
+Observación: {'status': 'ok', 'resultado': {'fecha': '2026-12-01', 'hora': '23:03:31', 'dia': 'Tuesday', 'zona_horaria': 'CST', 'dia_del_ano': 335, 'dias_restantes_ano': 30}}
+
+Iteración: 2
+Tokens: 543
+Latencia: 0.39790849999917555
+Herramienta: calculadora
+Argumentos: {'expresion': 'sqrt(30)'}
+Observación: {'status': 'ok', 'resultado': 5.477225575051661}
+
+Iteración: 3
+Tokens: 616
+Latencia: 0.29618085000038263
+
+Respuesta final:
+Hasta el 31 de diciembre faltan **30 días**.  
+La raíz cuadrada de esa cantidad es:
+
+\[
+\sqrt{30} \approx 5.477225575
+\]
+
+Métricas:
+Pasos: 3
+Tokens: 1612
+Latencia: 1.087 segundos
+Motivo de parada: respuesta_final
+Log: logs/e0f402951cad4fbabc404bcf5750f637.jsonl
+============================================================

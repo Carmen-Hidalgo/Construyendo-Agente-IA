@@ -1,0 +1,34 @@
+variante,consulta,repeticion,herramientas,uso_calculadora,trayectoria_correcta,errores,pasos,tokens,latencia,motivo_parada,respuesta,log
+vaga_temp_0,Calcula cuánto es 37 * 18 + 24.,1,,0,0,0,1,403,0.6445750099992438,respuesta_final,37 × 18 + 24 = 666 + 24 = **690**.,logs/48ab6d3a95534627a56cb8eff65147c8.jsonl
+vaga_temp_0,Calcula cuánto es 37 * 18 + 24.,2,,0,0,0,1,403,0.5790476160000253,respuesta_final,37 × 18 + 24 = 666 + 24 = **690**.,logs/ff4d58b4d5524850a88758449f1d6da4.jsonl
+vaga_temp_0,Calcula cuánto es 37 * 18 + 24.,3,,0,0,0,1,403,0.7715860079988488,respuesta_final,37 × 18 + 24 = 666 + 24 = **690**.,logs/cd0a0afa578147bda234b864ca610a37.jsonl
+vaga_temp_0,Calcula la raíz cuadrada de 625.,1,calculadora,1,1,0,2,726,0.8721730159995786,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/03f8f647d4184d248d638d63b3706d08.jsonl
+vaga_temp_0,Calcula la raíz cuadrada de 625.,2,calculadora,1,1,0,2,726,1.1730556980000983,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/45e3e149991e4050ad32e91bd3e772c8.jsonl
+vaga_temp_0,Calcula la raíz cuadrada de 625.,3,calculadora,1,1,0,2,726,0.9721894319955027,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/ec738e0707bc4a61a6dea570e0a5a080.jsonl
+vaga_temp_0,¿Qué hora es y cuánto es 15 * 7?,1,fecha_hora,0,0,0,2,868,1.07172471100057,respuesta_final,"La hora actual es **02:42:32** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/d671c64aa82248129d5e32aec66bcbc4.jsonl
+vaga_temp_0,¿Qué hora es y cuánto es 15 * 7?,2,fecha_hora,0,0,0,2,868,1.370446635002736,respuesta_final,"La hora actual es **02:42:54** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/fbfb6997d5b043ce99cfdb6c27431533.jsonl
+vaga_temp_0,¿Qué hora es y cuánto es 15 * 7?,3,fecha_hora,0,0,0,2,869,0.8701411619986175,respuesta_final,"La hora actual es **02:43:15** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/5410a658315f47a1b0d79b2e37ac49c7.jsonl
+precisa_temp_0,Calcula cuánto es 37 * 18 + 24.,1,calculadora,1,1,0,2,849,0.9701464780009701,respuesta_final,La operación \(37 \times 18 + 24\) da como resultado **690**.,logs/bfb8aa155c994c32849b224d6f4c2916.jsonl
+precisa_temp_0,Calcula cuánto es 37 * 18 + 24.,2,calculadora,1,1,0,2,849,0.9705602200046997,respuesta_final,La operación \(37 \times 18 + 24\) da como resultado **690**.,logs/749d073c5cad404898e2e23a70610720.jsonl
+precisa_temp_0,Calcula cuánto es 37 * 18 + 24.,3,calculadora,1,1,0,2,849,0.968485546996817,respuesta_final,La operación \(37 \times 18 + 24\) da como resultado **690**.,logs/4d8475b24ec846cba35e827e7f6b8b1f.jsonl
+precisa_temp_0,Calcula la raíz cuadrada de 625.,1,calculadora,1,1,0,2,779,1.171497207993525,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/e7e10e770ad54edb93b907b98faeaf2a.jsonl
+precisa_temp_0,Calcula la raíz cuadrada de 625.,2,calculadora,1,1,0,2,779,1.171006964003027,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/c0ace13c8d7c49c982e0d5a3733f2a81.jsonl
+precisa_temp_0,Calcula la raíz cuadrada de 625.,3,calculadora,1,1,0,2,779,0.9706102519994602,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/a4d45fe564fc44f4b355d33fd848a73d.jsonl
+precisa_temp_0,¿Qué hora es y cuánto es 15 * 7?,1,fecha_hora,0,0,0,2,898,1.0293075980007416,respuesta_final,"La hora actual es **02:45:42** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/fcf21055361d4f5caa5f23743ac64266.jsonl
+precisa_temp_0,¿Qué hora es y cuánto es 15 * 7?,2,fecha_hora,0,0,0,2,899,1.2132638290058821,respuesta_final,"La hora actual es **02:46:03** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/e8049882e6dc46b98701d66cbd1a4e72.jsonl
+precisa_temp_0,¿Qué hora es y cuánto es 15 * 7?,3,fecha_hora,0,0,0,2,899,0.9710677920011221,respuesta_final,"La hora actual es **02:46:24** (CST).  
+El resultado de \(15 \times 7\) es **105**.",logs/1d833ea46ccb4c28baf41d180a2eb922.jsonl
+precisa_temp_08,Calcula cuánto es 37 * 18 + 24.,1,calculadora,1,1,0,2,826,1.2644699000011315,respuesta_final,El resultado de la operación es **690**.,logs/bf00df9a4ebd4e688684ff66947b0c20.jsonl
+precisa_temp_08,Calcula cuánto es 37 * 18 + 24.,2,calculadora,1,1,0,2,845,1.1790524870011723,respuesta_final,El resultado de \(37 \times 18 + 24\) es **690**.,logs/ea3c16c86a0b4a4d86b65ed346d6997e.jsonl
+precisa_temp_08,Calcula cuánto es 37 * 18 + 24.,3,calculadora,1,1,0,2,854,1.2722983679996105,respuesta_final,El resultado de \(37 \times 18 + 24\) es **690**.,logs/9f9f68f223604431bb1e03aa0bde5d3b.jsonl
+precisa_temp_08,Calcula la raíz cuadrada de 625.,1,calculadora,1,1,0,2,796,1.071413213001506,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/0e322a69707c4710b03c3bb6bd3739a4.jsonl
+precisa_temp_08,Calcula la raíz cuadrada de 625.,2,calculadora,1,1,0,2,810,1.2722284359988407,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/2d2bda9dc49142de95ef9a0bb5a3a782.jsonl
+precisa_temp_08,Calcula la raíz cuadrada de 625.,3,calculadora,1,1,0,2,783,0.9713245430029929,respuesta_final,La raíz cuadrada de 625 es **25**.,logs/e8ae244f0d45436082d405d26f1c9ac5.jsonl
+precisa_temp_08,¿Qué hora es y cuánto es 15 * 7?,1,"fecha_hora, calculadora",1,1,0,3,1420,1.874412459001178,respuesta_final,La hora actual es **02:48:52** (CST) y el resultado de \(15 \times 7\) es **105**.,logs/2c636807b39848bcb704d3b1c411f68e.jsonl
+precisa_temp_08,¿Qué hora es y cuánto es 15 * 7?,2,"fecha_hora, calculadora",1,1,0,3,1459,1.4729847370035714,respuesta_final,La hora actual es **02:49:14 CST** y el resultado de \(15 \times 7\) es **105**.,logs/8d49f985827a409da5bc2ad227fc34f6.jsonl
+precisa_temp_08,¿Qué hora es y cuánto es 15 * 7?,3,fecha_hora,0,0,0,2,885,1.0716404289996717,respuesta_final,La hora actual es **02:49:36 (CST)** y el resultado de \(15 \times 7\) es **105**.,logs/e3f81396401a4485af01269883729299.jsonl

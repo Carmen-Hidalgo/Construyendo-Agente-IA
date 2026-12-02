@@ -1,0 +1,57 @@
+
+Variante: vaga_temp_0
+Repetición 1: []
+Repetición 2: []
+Repetición 3: []
+Repetición 1: ['calculadora']
+Repetición 2: ['calculadora']
+Repetición 3: ['calculadora']
+Repetición 1: ['fecha_hora']
+Repetición 2: ['fecha_hora']
+Repetición 3: ['fecha_hora']
+
+Variante: precisa_temp_0
+Repetición 1: ['calculadora']
+Repetición 2: ['calculadora']
+Repetición 3: ['calculadora']
+Repetición 1: ['calculadora']
+Repetición 2: ['calculadora']
+Repetición 3: ['calculadora']
+Repetición 1: ['fecha_hora']
+Repetición 2: ['fecha_hora']
+Repetición 3: ['fecha_hora']
+
+Variante: precisa_temp_08
+Repetición 1: ['calculadora']
+Repetición 2: ['calculadora']
+Repetición 3: ['calculadora']
+Repetición 1: ['calculadora']
+Repetición 2: ['calculadora']
+Repetición 3: ['calculadora']
+Repetición 1: ['fecha_hora', 'calculadora']
+Repetición 2: ['fecha_hora', 'calculadora']
+Repetición 3: ['fecha_hora']
+
+Variante: vaga_temp_0
+Ejecuciones: 9
+Uso calculadora: 33.33333333333333 %
+Trayectoria correcta: 33.33333333333333 %
+Errores de herramientas: 0
+Tokens medios: 665.7777777777778
+Latencia media: 0.9249932542216912
+
+Variante: precisa_temp_0
+Ejecuciones: 9
+Uso calculadora: 66.66666666666666 %
+Trayectoria correcta: 66.66666666666666 %
+Errores de herramientas: 0
+Tokens medios: 842.2222222222222
+Latencia media: 1.0484384320006939
+
+Variante: precisa_temp_08
+Ejecuciones: 9
+Uso calculadora: 88.88888888888889 %
+Trayectoria correcta: 88.88888888888889 %
+Errores de herramientas: 0
+Tokens medios: 964.2222222222222
+Latencia media: 1.2722027302232972

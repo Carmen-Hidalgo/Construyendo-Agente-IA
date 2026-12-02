@@ -1,0 +1,637 @@
+estrategia,caso,esperado,obtenido,correcto,latencia,tokens,reasoning_tokens,respuesta,error
+zero_shot,1,79,79.0,1,0.881946812998649,198,,"Para resolver este problema, primero calculamos el número total de lápices que hay inicialmente.
+
+1.  **Calcular el total de lápices:**
+    Hay 8 cajas y cada una contiene 12 lápices.
+    $$8 \times 12 = 96 \text{ lápices}$$
+
+2.  **Restar los lápices regalados:**
+    Se regalan 17 lápices.
+    $$96 - 17 = 79 \text{ lápices}$$
+
+Por lo tanto, quedan 79 lápices.
+
+RESPUESTA: 79",
+zero_shot,2,204,204.0,1,1.1556199059996288,274,,"Para encontrar el precio final del producto, primero debemos calcular el monto del descuento y luego restarlo del precio original.
+
+1.  **Calcular el monto del descuento:**
+    El descuento es del 15% sobre 240.
+    $$ \text{Descuento} = 240 \times 0.15 $$
+    $$ \text{Descuento} = 36 $$
+
+2.  **Calcular el precio final:**
+    Restamos el descuento del precio original.
+    $$ \text{Precio Final} = 240 - 36 $$
+    $$ \text{Precio Final} = 204 $$
+
+Alternativamente, podemos multiplicar el precio original por el porcentaje que se paga (100% - 15% = 85%):
+$$ 240 \times 0.85 = 204 $$
+
+El precio final es 204.
+
+RESPUESTA: 204",
+zero_shot,3,355,355.0,1,0.8720878189997165,293,,"Para calcular la distancia total recorrida por el automóvil, debemos sumar las distancias de cada tramo del viaje. La fórmula para calcular la distancia es:
+
+$$ \text{Distancia} = \text{Velocidad} \times \text{Tiempo} $$
+
+**Tramo 1:**
+*   Velocidad: $65 \text{ km/h}$
+*   Tiempo: $3 \text{ horas}$
+*   Distancia 1: $65 \times 3 = 195 \text{ km}$
+
+**Tramo 2:**
+*   Velocidad: $80 \text{ km/h}$
+*   Tiempo: $2 \text{ horas}$
+*   Distancia 2: $80 \times 2 = 160 \text{ km}$
+
+**Distancia Total:**
+$$ 195 \text{ km} + 160 \text{ km} = 355 \text{ km} $$
+
+RESPUESTA: 355",
+zero_shot,4,10,10.0,1,0.965689268999995,198,,"Para resolver este problema, primero debemos calcular el costo total de los libros.
+
+1.  **Calcular el costo total:**
+    Se compran 5 libros y cada uno cuesta 18.
+    $$5 \times 18 = 90$$
+
+2.  **Calcular el cambio (lo que sobra):**
+    Se paga con 100, por lo que restamos el costo total del dinero entregado.
+    $$100 - 90 = 10$$
+
+Por lo tanto, sobran 10 unidades de moneda.
+
+RESPUESTA: 10",
+zero_shot,5,145,145.0,1,1.080005733998405,238,,"Para resolver este problema, seguimos los pasos indicados:
+
+1.  **Cantidad inicial:** El tanque tiene 180 litros.
+2.  **Consumo:** Se consume un tercio de la cantidad inicial.
+    *   Un tercio de 180 es $180 / 3 = 60$ litros.
+    *   La cantidad restante después del consumo es $180 - 60 = 120$ litros.
+3.  **Agregado:** Se agregan 25 litros a la cantidad restante.
+    *   $120 + 25 = 145$ litros.
+
+Por lo tanto, el tanque tiene 145 litros.
+
+RESPUESTA: 145",
+zero_shot,6,32,32.0,1,0.7720937580015743,187,,"Para resolver este problema, primero determinamos cuántos grupos hay. Dado que hay 48 estudiantes y cada grupo tiene 6 estudiantes, dividimos el total de estudiantes entre el tamaño del grupo:
+
+$$ 48 \div 6 = 8 \text{ grupos} $$
+
+Luego, calculamos el total de materiales necesarios. Como cada grupo recibe 4 materiales, multiplicamos el número de grupos por la cantidad de materiales por grupo:
+
+$$ 8 \times 4 = 32 \text{ materiales} $$
+
+RESPUESTA: 32",
+zero_shot,7,185,185.0,1,0.671650795997266,198,,"Para resolver este problema, primero calculamos el total de dinero ahorrado y luego restamos el gasto.
+
+1.  **Calcular el ahorro total:**
+    La persona ahorra 35 por semana durante 8 semanas.
+    $$35 \times 8 = 280$$
+
+2.  **Restar el gasto:**
+    El total ahorrado es 280 y se gasta 95.
+    $$280 - 95 = 185$$
+
+Por lo tanto, le queda 185.
+
+RESPUESTA: 185",
+zero_shot,8,52,52.0,1,1.073205714001233,259,,"Para resolver este problema, debemos calcular el número total de patas de cada tipo de animal y luego sumarlas.
+
+1.  **Gallinas**:
+    *   Cada gallina tiene 2 patas.
+    *   Hay 12 gallinas.
+    *   Total de patas de gallinas = $12 \times 2 = 24$ patas.
+
+2.  **Vacas**:
+    *   Cada vaca tiene 4 patas.
+    *   Hay 7 vacas.
+    *   Total de patas de vacas = $7 \times 4 = 28$ patas.
+
+3.  **Total de patas**:
+    *   Sumamos las patas de las gallinas y las vacas.
+    *   $24 + 28 = 52$ patas.
+
+RESPUESTA: 52",
+zero_shot,9,180,180.0,1,1.374372599999333,280,,"Para resolver este problema, primero identificamos las dimensiones originales del rectángulo y luego aplicamos el cambio descrito.
+
+1.  **Dimensiones originales:**
+    *   Largo = 18 metros
+    *   Ancho = 7 metros
+
+2.  **Cambio en las dimensiones:**
+    *   El ancho se amplía en 3 metros.
+    *   Nuevo ancho = $7 + 3 = 10$ metros.
+    *   El largo permanece igual: 18 metros.
+
+3.  **Cálculo de la nueva área:**
+    *   La fórmula del área de un rectángulo es: $\text{Área} = \text{Largo} \times \text{Ancho}$.
+    *   $\text{Nueva Área} = 18 \times 10$.
+    *   $\text{Nueva Área} = 180$ metros cuadrados.
+
+RESPUESTA: 180",
+zero_shot,10,228,228.0,1,1.1735524510004325,263,,"Para resolver este problema, primero determinamos cuántas piezas son defectuosas y luego restamos esa cantidad del total para encontrar las piezas buenas.
+
+1.  **Calcular el número de piezas defectuosas:**
+    El 5% de 240 piezas son defectuosas.
+    $$ 240 \times 0.05 = 12 \text{ piezas defectuosas} $$
+
+2.  **Calcular el número de piezas buenas:**
+    Restamos las piezas defectuosas del total de piezas producidas.
+    $$ 240 - 12 = 228 \text{ piezas buenas} $$
+
+Alternativamente, podemos calcular directamente el porcentaje de piezas buenas. Si el 5% son defectuosas, entonces el 95% son buenas.
+$$ 240 \times 0.95 = 228 $$
+
+RESPUESTA: 228",
+zero_shot,11,40,40.0,1,0.7725398479997239,207,,"Para encontrar cuánto paga la tercera persona, primero debemos determinar el monto total que ya han pagado las dos primeras personas.
+
+1.  La primera persona paga 50.
+2.  La segunda persona paga 30.
+3.  Suma de las dos primeras: $50 + 30 = 80$.
+
+El total a pagar es 120. Para hallar la parte de la tercera persona, restamos lo que ya se pagó del total:
+
+$$120 - 80 = 40$$
+
+Por lo tanto, la tercera persona paga 40.
+
+RESPUESTA: 40",
+zero_shot,12,9,9.0,1,0.8734860399999889,211,,"Para determinar en qué piso termina el ascensor, seguimos el movimiento paso a paso a partir del piso inicial:
+
+1.  **Inicio:** Piso 2.
+2.  **Sube 8 pisos:** $2 + 8 = 10$.
+3.  **Baja 3 pisos:** $10 - 3 = 7$.
+4.  **Sube 6 pisos:** $7 + 6 = 13$.
+5.  **Baja 4 pisos:** $13 - 4 = 9$.
+
+El ascensor termina en el piso 9.
+
+RESPUESTA: 9",
+few_shot,1,79,79.0,1,0.7707366579998052,275,,"Para resolver este problema, primero calculamos el número total de lápices que hay inicialmente. Hay 8 cajas y cada una contiene 12 lápices, por lo que multiplicamos 8 por 12, lo que da un total de 96 lápices.
+
+A continuación, restamos los lápices que se regalan. Se regalan 17 lápices, así que restamos 17 del total inicial: 96 - 17 = 79.
+
+Por lo tanto, quedan 79 lápices.
+
+RESPUESTA: 79",
+few_shot,2,204,204.0,1,0.8725220470005297,272,,"Para encontrar el precio final del producto, primero calculamos el monto del descuento y luego lo restamos del precio original.
+
+1.  **Calcular el descuento:**
+    El descuento es el 15% de 240.
+    $$240 \times 0.15 = 36$$
+
+2.  **Calcular el precio final:**
+    Restamos el descuento del precio original.
+    $$240 - 36 = 204$$
+
+El precio final es 204.
+
+RESPUESTA: 204",
+few_shot,3,355,355.0,1,2.1773471230008,338,,"Para calcular la distancia total recorrida por el automóvil, debemos sumar las distancias de cada tramo del viaje. La distancia se calcula multiplicando la velocidad por el tiempo.
+
+**Tramo 1:**
+*   Velocidad: 65 km/h
+*   Tiempo: 3 horas
+*   Distancia 1 = $65 \times 3 = 195$ km
+
+**Tramo 2:**
+*   Velocidad: 80 km/h
+*   Tiempo: 2 horas
+*   Distancia 2 = $80 \times 2 = 160$ km
+
+**Distancia Total:**
+*   Total = Distancia 1 + Distancia 2
+*   Total = $195 + 160 = 355$ km
+
+RESPUESTA: 355",
+few_shot,4,10,10.0,1,0.8725679739982297,259,,"Para resolver este problema, primero calculamos el costo total de los libros. Se compran 5 libros y cada uno cuesta 18, por lo que el gasto total es $5 \times 18 = 90$.
+
+A continuación, restamos el gasto total del dinero con el que se pagó. Se pagó con 100, así que el cambio o lo que sobra es $100 - 90 = 10$.
+
+RESPUESTA: 10",
+few_shot,5,145,145.0,1,0.8727018009994936,329,,"Para resolver este problema, seguimos los pasos indicados:
+
+1.  **Calcular la cantidad consumida:**
+    El tanque tiene 180 litros y se consume un tercio.
+    $$ \frac{180}{3} = 60 \text{ litros} $$
+
+2.  **Calcular la cantidad restante tras el consumo:**
+    Restamos los litros consumidos del total inicial.
+    $$ 180 - 60 = 120 \text{ litros} $$
+
+3.  **Calcular la cantidad final tras la adición:**
+    Se agregan 25 litros a la cantidad restante.
+    $$ 120 + 25 = 145 \text{ litros} $$
+
+RESPUESTA: 145",
+few_shot,6,32,32.0,1,1.6753070849990763,300,,"Para resolver este problema, primero debemos determinar cuántos grupos hay. Sabemos que hay 48 estudiantes en total y que están distribuidos en grupos de 6. Por lo tanto, el número de grupos se calcula dividiendo el total de estudiantes entre el tamaño de cada grupo: $48 / 6 = 8$ grupos.
+
+Una vez que sabemos que hay 8 grupos, necesitamos calcular el total de materiales. Dado que cada grupo recibe 4 materiales, multiplicamos el número de grupos por la cantidad de materiales por grupo: $8 \times 4 = 32$.
+
+Así, se necesitan 32 materiales en total.
+
+RESPUESTA: 32",
+few_shot,7,185,185.0,1,3.080597268002748,252,,"Para resolver este problema, primero calculamos el total de dinero ahorrado. La persona ahorra 35 por semana durante 8 semanas, lo que da un total de $35 \times 8 = 280$.
+
+Luego, restamos la cantidad gastada, que es 95. Por lo tanto, el dinero que le queda es $280 - 95 = 185$.
+
+RESPUESTA: 185",
+few_shot,8,52,52.0,1,0.973031653000362,331,,"Para resolver este problema, primero debemos determinar cuántas patas tiene cada tipo de animal y luego sumar el total.
+
+1.  **Gallinas**: Cada gallina tiene 2 patas.
+    *   $12 \text{ gallinas} \times 2 \text{ patas/gallina} = 24 \text{ patas}$
+
+2.  **Vacas**: Cada vaca tiene 4 patas.
+    *   $7 \text{ vacas} \times 4 \text{ patas/vaca} = 28 \text{ patas}$
+
+3.  **Total de patas**: Sumamos las patas de las gallinas y las vacas.
+    *   $24 + 28 = 52 \text{ patas}$
+
+RESPUESTA: 52",
+few_shot,9,180,180.0,1,0.9731610390008427,325,,"Para resolver este problema, primero identificamos las dimensiones originales del rectángulo y luego aplicamos la modificación descrita.
+
+1.  **Dimensiones originales:**
+    *   Largo = 18 metros
+    *   Ancho = 7 metros
+
+2.  **Modificación:**
+    *   El ancho se amplía en 3 metros.
+    *   Nuevo ancho = $7 + 3 = 10$ metros.
+    *   El largo permanece igual: 18 metros.
+
+3.  **Cálculo de la nueva área:**
+    *   Área = Largo $\times$ Nuevo Ancho
+    *   Área = $18 \times 10$
+    *   Área = 180 metros cuadrados
+
+RESPUESTA: 180",
+few_shot,10,228,228.0,1,0.8624658949993318,291,,"Para resolver este problema, primero debemos calcular cuántas piezas son defectuosas. Sabemos que el 5% de las 240 piezas producidas son defectuosas.
+
+Calculamos el 5% de 240:
+$$ 240 \times 0.05 = 12 $$
+
+Por lo tanto, hay 12 piezas defectuosas.
+
+Para encontrar la cantidad de piezas buenas, restamos las piezas defectuosas del total de piezas producidas:
+$$ 240 - 12 = 228 $$
+
+Así, hay 228 piezas buenas.
+
+RESPUESTA: 228",
+few_shot,11,40,40.0,1,0.7828226420024293,243,,"Para resolver este problema, primero identificamos el total que deben pagar las tres personas, que es 120. Luego, sumamos lo que ya han pagado las dos primeras personas: 50 + 30 = 80. Finalmente, restamos esta suma al total para encontrar cuánto paga la tercera persona: 120 - 80 = 40.
+
+RESPUESTA: 40",
+few_shot,12,9,9.0,1,0.8726998769998318,297,,"Para resolver este problema, seguimos el movimiento del ascensor paso a paso, comenzando desde el piso inicial.
+
+1.  **Piso inicial:** 2
+2.  **Sube 8 pisos:** $2 + 8 = 10$
+3.  **Baja 3 pisos:** $10 - 3 = 7$
+4.  **Sube 6 pisos:** $7 + 6 = 13$
+5.  **Baja 4 pisos:** $13 - 4 = 9$
+
+El ascensor termina en el piso 9.
+
+RESPUESTA: 9",
+chain_of_thought,1,79,79.0,1,1.174146101999213,323,,"Para resolver este problema, seguiremos los siguientes pasos:
+
+**Paso 1: Calcular el número total de lápices iniciales.**
+Tenemos 8 cajas y cada una contiene 12 lápices. Para encontrar el total, multiplicamos el número de cajas por el número de lápices por caja:
+$$8 \times 12 = 96$$
+Por lo tanto, hay 96 lápices en total al inicio.
+
+**Paso 2: Restar los lápices regalados.**
+Se regalan 17 lápices. Para saber cuántos quedan, restamos esta cantidad del total inicial:
+$$96 - 17$$
+
+Realizamos la resta:
+- Unidades: $6 - 7$ no se puede, así que pedimos prestado 1 decena. El 9 se convierte en 8 y el 6 se convierte en 16.
+- $16 - 7 = 9$
+- Decenas: $8 - 1 = 7$
+
+El resultado es 79.
+
+**Conclusión:**
+Quedan 79 lápices.
+
+RESPUESTA: 79",
+chain_of_thought,2,204,204.0,1,0.8728640579975036,335,,"Para encontrar el precio final del producto, seguiremos estos pasos:
+
+1.  **Calcular el monto del descuento:**
+    Primero, determinamos cuánto dinero se descuenta del precio original. Esto se hace multiplicando el precio original por el porcentaje de descuento.
+    
+    $$ \text{Descuento} = \text{Precio Original} \times \text{Porcentaje de Descuento} $$
+    $$ \text{Descuento} = 240 \times 0.15 $$
+
+    Realizamos la multiplicación:
+    $$ 240 \times 0.15 = 36 $$
+
+    Por lo tanto, el descuento es de 36.
+
+2.  **Calcular el precio final:**
+    Restamos el monto del descuento del precio original para obtener el precio que se debe pagar.
+    
+    $$ \text{Precio Final} = \text{Precio Original} - \text{Descuento} $$
+    $$ \text{Precio Final} = 240 - 36 $$
+
+    Realizamos la resta:
+    $$ 240 - 36 = 204 $$
+
+El precio final del producto es 204.
+
+RESPUESTA: 204",
+chain_of_thought,3,355,355.0,1,1.3683254759998817,351,,"Para resolver este problema, debemos calcular la distancia recorrida en cada tramo del viaje y luego sumarlas. La fórmula para calcular la distancia es:
+
+$$ \text{Distancia} = \text{Velocidad} \times \text{Tiempo} $$
+
+**Paso 1: Calcular la distancia del primer tramo**
+*   Velocidad: $65 \text{ km/h}$
+*   Tiempo: $3 \text{ horas}$
+
+$$ d_1 = 65 \times 3 = 195 \text{ km} $$
+
+**Paso 2: Calcular la distancia del segundo tramo**
+*   Velocidad: $80 \text{ km/h}$
+*   Tiempo: $2 \text{ horas}$
+
+$$ d_2 = 80 \times 2 = 160 \text{ km} $$
+
+**Paso 3: Calcular la distancia total**
+Sumamos las distancias de ambos tramos:
+
+$$ \text{Distancia Total} = d_1 + d_2 $$
+$$ \text{Distancia Total} = 195 + 160 = 355 \text{ km} $$
+
+RESPUESTA: 355",
+chain_of_thought,4,10,10.0,1,1.2805591910000658,208,,"Para resolver este problema, seguiremos los siguientes pasos:
+
+1.  **Calcular el costo total de los libros:**
+    Se compran 5 libros y cada uno cuesta 18.
+    $$5 \times 18 = 90$$
+
+2.  **Calcular el cambio (lo que sobra):**
+    Se paga con un billete de 100. Restamos el costo total de los libros al dinero entregado.
+    $$100 - 90 = 10$$
+
+Por lo tanto, sobran 10 unidades de moneda.
+
+RESPUESTA: 10",
+chain_of_thought,5,145,145.0,1,1.073790206999547,348,,"Para resolver este problema, seguiremos los pasos indicados en el enunciado:
+
+**Paso 1: Calcular la cantidad de líquido consumida.**
+El tanque inicialmente tiene 180 litros. Se consume un tercio ($1/3$) de esa cantidad.
+$$ \text{Cantidad consumida} = 180 \times \frac{1}{3} $$
+$$ \text{Cantidad consumida} = \frac{180}{3} = 60 \text{ litros} $$
+
+**Paso 2: Calcular la cantidad de líquido restante después del consumo.**
+Restamos la cantidad consumida de la cantidad inicial.
+$$ \text{Líquido restante} = 180 - 60 $$
+$$ \text{Líquido restante} = 120 \text{ litros} $$
+
+**Paso 3: Agregar los nuevos litros.**
+Al líquido restante se le agregan 25 litros.
+$$ \text{Cantidad final} = 120 + 25 $$
+$$ \text{Cantidad final} = 145 \text{ litros} $$
+
+Por lo tanto, el tanque tiene 145 litros.
+
+RESPUESTA: 145",
+chain_of_thought,6,32,32.0,1,1.8763420070026768,269,,"Para resolver este problema, seguiremos los siguientes pasos lógicos:
+
+**Paso 1: Determinar el número de grupos.**
+Sabemos que hay 48 estudiantes en total y que se distribuyen en grupos de 6 estudiantes cada uno. Para encontrar la cantidad de grupos, dividimos el número total de estudiantes entre el tamaño de cada grupo:
+$$ 48 \div 6 = 8 \text{ grupos} $$
+
+**Paso 2: Calcular el total de materiales necesarios.**
+Cada uno de los 8 grupos recibe 4 materiales. Para encontrar el total de materiales, multiplicamos el número de grupos por la cantidad de materiales por grupo:
+$$ 8 \text{ grupos} \times 4 \text{ materiales/grupo} = 32 \text{ materiales} $$
+
+Por lo tanto, se necesitan un total de 32 materiales.
+
+RESPUESTA: 32",
+chain_of_thought,7,185,185.0,1,0.882843392999348,288,,"Para resolver este problema, seguiremos los siguientes pasos:
+
+1.  **Calcular el total ahorrado:**
+    La persona ahorra 35 unidades de moneda por semana durante 8 semanas.
+    $$ \text{Total ahorrado} = 35 \times 8 $$
+    $$ 35 \times 8 = 280 $$
+
+2.  **Restar el gasto:**
+    A la cantidad total ahorrada, le restamos el dinero que gastó (95).
+    $$ \text{Dinero restante} = \text{Total ahorrado} - \text{Gasto} $$
+    $$ \text{Dinero restante} = 280 - 95 $$
+
+3.  **Realizar la resta:**
+    $$ 280 - 95 = 185 $$
+
+Por lo tanto, a la persona le quedan 185 unidades de moneda.
+
+RESPUESTA: 185",
+chain_of_thought,8,52,52.0,1,0.8621352720001596,295,,"Para resolver este problema, debemos calcular el número total de patas de cada tipo de animal y luego sumarlas.
+
+**Paso 1: Calcular las patas de las gallinas**
+*   Cada gallina tiene 2 patas.
+*   Hay 12 gallinas.
+*   Cálculo: $12 \times 2 = 24$ patas.
+
+**Paso 2: Calcular las patas de las vacas**
+*   Cada vaca tiene 4 patas.
+*   Hay 7 vacas.
+*   Cálculo: $7 \times 4 = 28$ patas.
+
+**Paso 3: Sumar el total de patas**
+*   Patas de gallinas + Patas de vacas = Total de patas.
+*   Cálculo: $24 + 28 = 52$.
+
+Por lo tanto, hay un total de 52 patas en la granja.
+
+RESPUESTA: 52",
+chain_of_thought,9,180,180.0,1,0.7737132649999694,329,,"Para resolver este problema, seguiremos los siguientes pasos:
+
+1.  **Identificar las dimensiones originales:**
+    *   Largo ($L$) = 18 metros
+    *   Ancho ($A$) = 7 metros
+
+2.  **Calcular el nuevo ancho:**
+    El problema indica que el ancho se amplía en 3 metros.
+    *   Nuevo Ancho ($A_{nuevo}$) = Ancho original + 3 metros
+    *   $A_{nuevo} = 7 + 3 = 10$ metros
+
+3.  **Calcular la nueva área:**
+    El área de un rectángulo se calcula multiplicando su largo por su ancho. El largo no ha cambiado, por lo que sigue siendo 18 metros.
+    *   Nueva Área = Largo $\times$ Nuevo Ancho
+    *   Nueva Área = $18 \times 10$
+
+4.  **Realizar la multiplicación:**
+    *   $18 \times 10 = 180$
+
+La nueva área del rectángulo es de 180 metros cuadrados.
+
+RESPUESTA: 180",
+chain_of_thought,10,228,228.0,1,1.2741463229976944,324,,"Para resolver este problema, seguiremos los siguientes pasos:
+
+1.  **Calcular la cantidad de piezas defectuosas:**
+    Sabemos que el 5% de las 240 piezas son defectuosas.
+    $$ \text{Piezas defectuosas} = 240 \times 0.05 $$
+    $$ \text{Piezas defectuosas} = 12 $$
+
+2.  **Calcular la cantidad de piezas buenas:**
+    Las piezas buenas son el total de piezas menos las piezas defectuosas.
+    $$ \text{Piezas buenas} = \text{Total} - \text{Defectuosas} $$
+    $$ \text{Piezas buenas} = 240 - 12 $$
+    $$ \text{Piezas buenas} = 228 $$
+
+**Método alternativo:**
+Si el 5% son defectuosas, entonces el 95% son buenas.
+$$ \text{Piezas buenas} = 240 \times 0.95 $$
+$$ \text{Piezas buenas} = 228 $$
+
+RESPUESTA: 228",
+chain_of_thought,11,40,40.0,1,0.8730162119973102,269,,"Para resolver este problema, seguimos estos pasos lógicos:
+
+1.  **Identificar el total a pagar:**
+    El monto total que deben pagar las tres personas juntas es 120.
+
+2.  **Identificar las cantidades ya pagadas:**
+    *   La primera persona paga 50.
+    *   La segunda persona paga 30.
+
+3.  **Calcular la suma de los pagos conocidos:**
+    Sumamos lo que pagaron la primera y la segunda persona:
+    $$50 + 30 = 80$$
+
+4.  **Calcular el pago de la tercera persona:**
+    Restamos la suma de los pagos conocidos del total para encontrar cuánto debe pagar la tercera persona:
+    $$120 - 80 = 40$$
+
+Por lo tanto, la tercera persona paga 40.
+
+RESPUESTA: 40",
+chain_of_thought,12,9,9.0,1,0.97326516099929,345,,"Para resolver este problema, seguiremos el movimiento del ascensor paso a paso, partiendo del piso inicial y aplicando cada desplazamiento indicado.
+
+1.  **Piso inicial:** El ascensor comienza en el piso **2**.
+2.  **Primer movimiento:** Sube 8 pisos.
+    *   Cálculo: $2 + 8 = 10$
+    *   El ascensor está ahora en el piso 10.
+3.  **Segundo movimiento:** Baja 3 pisos.
+    *   Cálculo: $10 - 3 = 7$
+    *   El ascensor está ahora en el piso 7.
+4.  **Tercer movimiento:** Sube 6 pisos.
+    *   Cálculo: $7 + 6 = 13$
+    *   El ascensor está ahora en el piso 13.
+5.  **Cuarto movimiento:** Baja 4 pisos.
+    *   Cálculo: $13 - 4 = 9$
+    *   El ascensor termina en el piso 9.
+
+Por lo tanto, el ascensor termina en el piso 9.
+
+RESPUESTA: 9",
+razonamiento_nativo,1,79,79.0,1,1.1436729230008496,202,72,"**Paso 1:** Calcular el total de lápices.
+
+8 cajas × 12 lápices = 96 lápices
+
+**Paso 2:** Restar los lápices regalados.
+
+96 − 17 = 79
+
+RESPUESTA: 79",
+razonamiento_nativo,2,204,204.0,1,1.3047186270014208,233,92,"Para calcular el precio final:
+
+1. **Calcular el descuento:**
+   240 × 0,15 = 36
+
+2. **Restar el descuento del precio original:**
+   240 − 36 = 204
+
+El precio final del producto es **204**.
+
+RESPUESTA: 204",
+razonamiento_nativo,3,355,355.0,1,0.873029956001119,254,93,"Para calcular la distancia total, sumo las distancias de cada tramo:
+
+**Tramo 1:** 3 h × 65 km/h = 195 km
+**Tramo 2:** 2 h × 80 km/h = 160 km
+
+**Distancia total:** 195 + 160 = 355 km
+
+RESPUESTA: 355",
+razonamiento_nativo,4,10,10.0,1,1.1741558740031905,188,62,"Se compran 5 libros a 18 cada uno:
+
+5 × 18 = 90
+
+Se paga con 100, por lo que el cambio es:
+
+100 - 90 = 10
+
+RESPUESTA: 10",
+razonamiento_nativo,5,145,145.0,1,0.8730293110020284,269,99,"**Paso 1:** Se consume un tercio de 180 litros:
+180 ÷ 3 = 60 litros consumidos.
+
+**Paso 2:** Litros restantes:
+180 − 60 = 120 litros.
+
+**Paso 3:** Se agregan 25 litros:
+120 + 25 = 145 litros.
+
+RESPUESTA: 145",
+razonamiento_nativo,6,32,32.0,1,1.173929347001831,224,90,"**Paso 1:** Calcular el número de grupos.
+
+48 estudiantes ÷ 6 estudiantes por grupo = **8 grupos**
+
+**Paso 2:** Calcular los materiales totales.
+
+8 grupos × 4 materiales por grupo = **32 materiales**
+
+RESPUESTA: 32",
+razonamiento_nativo,7,185,185.0,1,0.9747397329992964,188,67,"**Resolución:**
+
+1. Total ahorrado: 35 × 8 = 280
+2. Dinero que le queda: 280 - 95 = 185
+
+RESPUESTA: 185",
+razonamiento_nativo,8,52,52.0,1,0.7717244189989287,223,77,"Para resolver el problema, cuento las patas de cada animal:
+
+- **Gallinas:** 12 gallinas × 2 patas = 24 patas
+- **Vacas:** 7 vacas × 4 patas = 28 patas
+
+**Total:** 24 + 28 = 52 patas
+
+RESPUESTA: 52",
+razonamiento_nativo,9,180,180.0,1,1.1754673569994338,409,228,"## Solución
+
+El rectángulo original mide **18 m × 7 m**, donde:
+- Largo = 18 m
+- Ancho = 7 m
+
+Se amplía el ancho en 3 metros:
+
+$$\text{Nuevo ancho} = 7 + 3 = 10 \text{ m}$$
+
+La nueva área es:
+
+$$A = 18 \times 10 = 180 \text{ m}^2$$
+
+RESPUESTA: 180",
+razonamiento_nativo,10,228,228.0,1,1.0722654490018613,217,78,"Se producen 240 piezas y un 5% son defectuosas.
+
+**Piezas defectuosas:** 5% de 240 = 0,05 × 240 = 12
+
+**Piezas buenas:** 240 − 12 = 228
+
+RESPUESTA: 228",
+razonamiento_nativo,11,40,40.0,1,0.5720356009987881,185,60,"El total es 120.
+
+- Primera persona: 50
+- Segunda persona: 30
+- Tercera persona: 120 − 50 − 30 = **40**
+
+RESPUESTA: 40",
+razonamiento_nativo,12,9,9.0,1,0.754430932996911,277,93,"Sigo el recorrido del ascensor paso a paso:
+
+- Empieza en el piso **2**
+- Sube 8 pisos: 2 + 8 = **10**
+- Baja 3 pisos: 10 − 3 = **7**
+- Sube 6 pisos: 7 + 6 = **13**
+- Baja 4 pisos: 13 − 4 = **9**
+
+El ascensor termina en el piso 9.
+
+RESPUESTA: 9",
