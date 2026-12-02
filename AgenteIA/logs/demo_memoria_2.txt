@@ -1,0 +1,142 @@
+PS D:\JAVIER DÍAZ\Documents\TEC\IA\Proyecto-Final\Construyendo-Agente-IA\AgenteIA> .venv\Scripts\python main.py
+Agente de IA
+Escribe 'salir' para terminar.
+
+Usuario: Calcula 37 * 18 + 24
+
+============================================================
+
+Iteración: 1
+Tokens: 608
+Latencia: 0.7706793999986985
+Herramienta: calculadora
+Argumentos: {'expresion': '37 * 18 + 24'}
+Observación: {'status': 'ok', 'resultado': 690}
+
+Iteración: 2
+Tokens: 651
+Latencia: 0.3118034999988595
+
+Respuesta final:
+El resultado de la operación \(37 \times 18 + 24\) es **690**.
+
+Métricas:
+Pasos: 2
+Tokens: 1259
+Latencia: 1.084 segundos
+Motivo de parada: respuesta_final
+Log: logs\ab71e696b66e4cf3bb6a6c5b591dac35.jsonl
+============================================================
+
+Usuario: ¿y cuánto es eso por 12?
+
+============================================================
+
+Iteración: 1
+Tokens: 686
+Latencia: 0.6656781000001502
+Herramienta: calculadora
+Argumentos: {'expresion': '690 * 12'}
+Observación: {'status': 'ok', 'resultado': 8280}
+
+Iteración: 2
+Tokens: 707
+Latencia: 0.37089469999955327
+
+Respuesta final:
+Multiplicando 690 por 12 obtenemos **8 280**.
+
+Métricas:
+Pasos: 2
+Tokens: 1393
+Latencia: 1.038 segundos
+Motivo de parada: respuesta_final
+Log: logs\fa353e5a6bb749f6a4a4fd67307a6f5e.jsonl
+============================================================
+
+Usuario: ¿Qué causó el apagón en la península ibérica de 2025?
+Loading weights: 100%|██████████████████████████████████| 199/199 [00:00<00:00, 3377.99it/s]
+
+============================================================
+
+Iteración: 1
+Tokens: 777
+Latencia: 11.761340800001562
+Herramienta: buscar_conocimiento
+Argumentos: {'consulta': 'causa del apagón ibérico de 2025'}
+Observación: {'status': 'ok', 'resultado': [{'posicion': 1, 'id': '05_apagón_en_la_península_ibérica_de_2025.md#3', 'titulo': 'Apagón en la península ibérica de 2025', 'url': 'https://es.wikipedia.org/wiki/Apag%C3%B3n_en_la_pen%C3%ADnsula_ib%C3%A9rica_de_2025 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.6092, 'texto': 'Según el informe final de la Red Europea de Gestores de Redes de Transporte de Electricidad, el apagón se produjo por un aumento rápido e incontrolado de la tensión del sistema eléctrico, que provocó la pérdida de control del sistema y la posterior desconexión en cascada de la generación, conduciendo a una situación de inestabilidad generalizada.'}, {'posicion': 2, 'id': '05_apagón_en_la_península_ibérica_de_2025.md#7', 'titulo': 'Apagón en la península ibérica de 2025', 'url': 'https://es.wikipedia.org/wiki/Apag%C3%B3n_en_la_pen%C3%ADnsula_ib%C3%A9rica_de_2025 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.5915, 'texto': 'En enero de 2025, la Comisión Nacional de los Mercados y la Competencia (CNMC) advirtió sobre dificultades en el control de tensión de la red eléctrica, señalando la existencia de oscilaciones que podrían afectar a la estabilidad del sistema.'}, {'posicion': 3, 'id': '05_apagón_en_la_península_ibérica_de_2025.md#6', 'titulo': 'Apagón en la península ibérica de 2025', 'url': 'https://es.wikipedia.org/wiki/Apag%C3%B3n_en_la_pen%C3%ADnsula_ib%C3%A9rica_de_2025 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.5884, 'texto': 'Estas activaciones se produjeron en un contexto de elevada demanda eléctrica, bajas temperaturas y reducida producción eólica.'}]}        
+
+Iteración: 2
+Tokens: 1538
+Latencia: 0.8492702000003192
+
+Respuesta final:
+El apagón que afectó a la península ibérica en enero de 2025 se debió principalmente a un **aumento rápido e incontrolado de la tensión del sistema eléctrico**. Este sobre‑tension provocó la pérdida de control del sistema y desencadenó una desconexión en cascada de la generación, lo que llevó a una inestabilidad generalizada y al corte masivo de energía.
+
+> *“Según el informe final de la Red Europea de Gestores de Redes de Transporte de Electricidad, el apagón se produjo por un aumento rápido e incontrolado de la tensión del sistema eléctrico, que provocó la pérdida de control del sistema y la posterior desconexión en cascada de la generación, conduciendo a una situación de inestabilidad generalizada.”*
+> (Fuente: Wikipedia, “Apagón en la península ibérica de 2025”, consultado 2026‑12‑02)       
+
+Métricas:
+Pasos: 2
+Tokens: 2315
+Latencia: 32.908 segundos
+Motivo de parada: respuesta_final
+Log: logs\7bc635e4047f42e8802506838b6881cb.jsonl
+============================================================
+
+Usuario: ¿Quién ganó las elecciones de Costa Rica de 2026?
+
+============================================================
+
+Iteración: 1
+Tokens: 1550
+Latencia: 0.5208970000003319
+Herramienta: buscar_conocimiento
+Argumentos: {'consulta': 'elecciones de Costa Rica 2026 ganador'}
+Observación: {'status': 'ok', 'resultado': [{'posicion': 1, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#1', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.8677, 'texto': 'Las elecciones generales de Costa Rica de 2026 se celebraron el 1 de febrero de 2026, conforme a lo establecido en la vigente Constitución Política de Costa Rica de 1949. En ellas, se eligieron al presidente, a dos vicepresidentes y a los 57 diputados que integran la Asamblea Legislativa.'}, {'posicion': 2, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#2', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.8593, 'texto': 'Estas elecciones representaron los decimonovenos comicios de este tipo realizados en el país desde la entrada en vigor de la Constitución de 1949.'}, {'posicion': 3, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#3', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.7483, 'texto': 'Los resultados de la jornada electoral se empezaron a emitir por el TSE a las 20:45 (UTC-06:00), los cuales definieron que Laura Fernández Delgado superó ampliamente el umbral del 40%, convirtiéndose así en la segunda presidenta electa sin necesidad de segunda vuelta, escenario que no se daba desde las elecciones de 2010, cuando Laura Chinchilla ganó con el 46,91% de los votos.'}]}
+
+Iteración: 2
+Tokens: 2303
+Latencia: 0.5783025000000634
+
+Respuesta final:
+Las elecciones generales de Costa Rica de 2026 se celebraron el 1 de febrero de 2026. Los resultados emitidos por el Tribunal Supremo Electoral (TSE) mostraron que **Laura Fernández Delgado** superó ampliamente el umbral del 40 %, convirtiéndose en la segunda presidenta electa sin necesidad de segunda vuelta.
+
+> *“Los resultados de la jornada electoral se empezaron a emitir por el TSE a las 20:45 (UTC‑06:00), los cuales definieron que Laura Fernández Delgado superó ampliamente el umbral del 40 %, convirtiéndose así en la segunda presidenta electa sin necesidad de segunda vuelta, escenario que no se daba desde las elecciones de 2010, cuando Laura Chinchilla ganó con el 46,91 % de los votos.”*
+> (Fuente: Wikipedia, “Elecciones generales de Costa Rica de 2026”, consultado 2026‑12‑02)   
+
+Métricas:
+Pasos: 2
+Tokens: 3853
+Latencia: 1.112 segundos
+Motivo de parada: respuesta_final
+Log: logs\608f944121d4487bb5b4dfa3d536cbd6.jsonl
+============================================================
+
+Usuario: ¿Cuál fue el primer resultado que calculamos?
+
+============================================================
+
+Compactación del historial: 1920 -> 1107 tokens estimados
+Resumen: El usuario pidió calcular \(37 \times 18 + 24\); el asistente usó la calculadora y obtuvo **690**. Luego, al preguntar “¿y cuánto es eso por 12?”, el asistente calculó \(690 \times 12 = 8 280\). Finalmente, el usuario preguntó sobre el apagón en la península ibérica de 2025. El asistente consultó la Wikipedia y explicó que el apagón, ocurrido en enero de 2025, se debió a un “aumento rápido e incontrolado de la tensión del sistema eléctrico”, provocando una desconexión en cascada y la pérdida de control del sistema. Fuente citada: *Apagón en la península ibérica de 2025* (Wikipedia, CC BY‑SA 4.0, consultado 2026‑12‑02).
+
+Iteración: 1
+Tokens: 1618
+Latencia: 0.5891907999994146
+
+Respuesta final:
+El primer cálculo que realizamos fue:
+
+\[
+37 \times 18 + 24 = 666 + 24 = \boxed{690}
+\]
+
+Ese fue el resultado inicial que obtuvimos.
+
+Métricas:
+Pasos: 1
+Tokens: 2643
+Latencia: 1.46 segundos
+Motivo de parada: respuesta_final
+Log: logs\a08a74b5d8b348daa95e00708c40f024.jsonl
+============================================================

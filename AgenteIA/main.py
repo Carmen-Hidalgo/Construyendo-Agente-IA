@@ -26,7 +26,16 @@ def mostrar_resultado(resultado):
     print("\n" + "=" * 60)
 
     for evento in resultado["traza"]:
-        if evento["evento"] == "respuesta_llm":
+        if evento["evento"] == "compactacion":
+            print(
+                "\nCompactación del historial:",
+                evento["tokens_antes"], "->",
+                evento["tokens_despues"], "tokens estimados"
+            )
+
+            print("Resumen:", evento["resumen"])
+
+        elif evento["evento"] == "respuesta_llm":
 
             print("\nIteración:", evento["paso"])
 
@@ -83,7 +92,8 @@ def modo_interactivo():
         if not consulta:
             continue
 
-        resultado = agente.ejecutar(consulta)
+        # Memoria de corto plazo
+        resultado = agente.ejecutar(consulta, conservar_historial=True)
         mostrar_resultado(resultado)
 
 

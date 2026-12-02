@@ -31,10 +31,51 @@ Cuando tengas suficiente información, proporciona
 una respuesta final clara en español.
 """
 
+PROMPT_RESUMEN = """
+Resume la siguiente conversación entre un usuario y un asistente.
+Conserva los datos concretos que puedan necesitarse después:
+números, resultados de cálculos, nombres, fechas y fuentes.
+Responde solo con el resumen, en español, en menos de 150 palabras.
+"""
+
+
+def estimar_tokens(mensajes):
+    return len(json.dumps(mensajes, ensure_ascii=False, default=str)) // 4
+
+
+def transcribir(mensajes):
+    """Convierte mensajes del historial en texto plano para resumirlos."""
+
+    lineas = []
+
+    for m in mensajes:
+        if m["role"] == "system":
+            lineas.append(f"[Resumen anterior] {m['content']}")
+
+        elif m["role"] == "user":
+            lineas.append(f"Usuario: {m['content']}")
+
+        elif m["role"] == "assistant":
+            for llamada in m.get("tool_calls") or []:
+                funcion = llamada["function"]
+                lineas.append(
+                    f"Asistente usa {funcion['name']}({funcion['arguments']})"
+                )
+
+            if m["content"]:
+                lineas.append(f"Asistente: {m['content']}")
+
+        elif m["role"] == "tool":
+            lineas.append(f"Resultado: {m['content'][:500]}")
+
+    return "\n".join(lineas)
+
+
 class Agente:
     def __init__(self, system_prompt=SYSTEM_PROMPT, max_iteraciones=8,
         max_tokens=12000, max_tiempo=60, temperature=0, model=None,
-        schemas=None, ejecutor=None):
+        schemas=None, ejecutor=None, umbral_compactacion=1500,
+        turnos_recientes=1):
 
         self.system_prompt = system_prompt
         self.max_iteraciones = max_iteraciones
@@ -44,15 +85,87 @@ class Agente:
         self.model = model
         self.schemas = schemas
 
+        # Memoria: si el historial supera el umbral
+        # los turnos viejos se reemplazan por un resumen y se conservan
+        # completos solo los ultimos turnos_recientes.
+        
+        self.umbral_compactacion = umbral_compactacion
+        self.turnos_recientes = turnos_recientes
+
         self.ejecutor = (ejecutor or ejecutar_herramienta)
 
         self.historial = []
+        self.inicios_turno = []
         self.traza = []
         self.reiniciar_historial()
 
     def reiniciar_historial(self):
 
         self.historial = [{"role": "system", "content": self.system_prompt}]
+        self.inicios_turno = []
+
+    def compactar_historial(self):
+        """Reemplaza los turnos viejos por un resumen generado por el LLM."""
+
+        tokens_antes = estimar_tokens(self.historial)
+
+        if tokens_antes <= self.umbral_compactacion:
+            return 0
+
+        if len(self.inicios_turno) <= self.turnos_recientes:
+            return 0
+
+        # Se corta al inicio de un turno del usuario
+        # una llamada a herramienta del resultado.
+        corte = self.inicios_turno[-self.turnos_recientes]
+        viejos = self.historial[1:corte]
+
+        try:
+            mensaje, metricas = consultar_llm(
+                mensajes=[
+                    {"role": "system", "content": PROMPT_RESUMEN},
+                    {"role": "user", "content": transcribir(viejos)}
+                ],
+                model=self.model,
+                temperature=0
+            )
+
+        except Exception as error:
+            self.registrar("error_compactacion", error=str(error))
+            return 0
+
+        resumen = (mensaje.content or "").strip()
+
+        if not resumen:
+            self.registrar("error_compactacion", error="Resumen vacío")
+            return metricas["total_tokens"]
+
+        self.historial = (
+            [
+                self.historial[0],
+                {
+                    "role": "system",
+                    "content": f"Resumen de la conversación anterior:\n{resumen}"
+                }
+            ]
+            + self.historial[corte:]
+        )
+
+        # Los turnos conservados se pasan al nuevo inicio del historial.
+        self.inicios_turno = [
+            i - corte + 2 for i in self.inicios_turno if i >= corte
+        ]
+
+        self.registrar(
+            "compactacion",
+            tokens_antes=tokens_antes,
+            tokens_despues=estimar_tokens(self.historial),
+            mensajes_resumidos=len(viejos),
+            resumen=resumen,
+            metricas=metricas
+        )
+
+        return metricas["total_tokens"]
 
     def registrar(self, evento, **datos):
         entrada = {"timestamp": datetime.now().isoformat(), "evento": evento, **datos}
@@ -86,13 +199,17 @@ class Agente:
         respuesta_final = ""
         motivo_parada = "max_iteraciones"
 
+        if conservar_historial:
+            tokens_totales += self.compactar_historial()
+
+        self.inicios_turno.append(len(self.historial))
         self.historial.append({"role": "user", "content": consulta})
 
         self.registrar("inicio", consulta=consulta, system_prompt=self.system_prompt)
 
         for paso in range(1, self.max_iteraciones + 1):
 
-            # CONDICIONES DE PARADA
+            
             tiempo_restante = (
                 self.max_tiempo
                 - (time.perf_counter() - inicio)
@@ -131,7 +248,7 @@ class Agente:
 
                 self.registrar("error_llm", paso=paso, error=str(error))
 
-                # Informar al modelo para permitir una corrección en la siguiente vuelta.
+               
                 self.historial.append({
                     "role": "user",
                     "content": (
@@ -195,7 +312,7 @@ class Agente:
                 motivo_parada = "respuesta_final"
                 break
 
-            # EJECUTAR HERRAMIENTAS
+            # HERRAMIENTAS
             for llamada in llamadas:
                 nombre = llamada.function.name
 
@@ -234,7 +351,7 @@ class Agente:
                     latencia=latencia_tool
                 )
 
-                # Regresar la observación al modelo.
+                # Regresar la observacion al modelo.
                 self.historial.append({
                     "role": "tool",
                     "tool_call_id": llamada.id,
