@@ -1,0 +1,28 @@
+caso,categoria,consulta,respuesta,verificacion_exacta,juez_correccion,juez_completitud,juez_justificacion,error_juez,correcto,herramientas_esperadas,herramientas_usadas,herramientas_ok,errores_herramienta,trayectoria_ok,pasos
+1,calculo,¿Cuánto es 37 * 18 + 24?,La operación \(37 \times 18 + 24\) da como resultado **690**.,1,2,2,Respuesta correcta y completa.,,1,calculadora,calculadora,1,0,1,2
+2,calculo,Calcula la raíz cuadrada de 2025.,La raíz cuadrada de 2025 es **45**.,1,2,2,El asistente responde correctamente y completa la pregunta.,,1,calculadora,calculadora,1,0,1,2
+3,calculo,¿Cuánto es el 15 % de 2340?,El 15 % de 2340 es **351**.,1,2,2,El asistente responde correctamente y completa la pregunta.,,1,calculadora,calculadora,1,0,1,2
+4,fecha + calculo,¿Cuántos días faltan para el 31 de diciembre? Multiplica esa cantidad por 24.,"Para el 31 de diciembre faltan **29 días**.  
+Multiplicando esa cantidad por 24:
+
+\[
+29 \times 24 = 696
+\]
+
+**Resultado:** 696.",1,2,2,Respuesta coincide y completa.,,1,"fecha_hora, calculadora","calculadora, fecha_hora",1,0,1,3
+5,archivo,Lee el archivo notas.txt y dime cómo se llama el personaje principal.,El personaje principal se llama **Mateo**.,1,2,2,Respuesta correcta y completa.,,1,leer_archivo,leer_archivo,1,0,1,2
+6,rag,¿Quién ganó las elecciones presidenciales de Costa Rica de 2026?,"La presidenta electa en las elecciones presidenciales de Costa Rica de 2026 fue **Laura Fernández Delgado**. Según los resultados publicados por el Tribunal Supremo Electoral, ella superó ampliamente el umbral del 40 % de los votos, convirtiéndose en la segunda presidenta electa sin necesidad de segunda vuelta, algo que no se había dado desde las elecciones de 2010.  
+
+Fuente: Wikipedia – “Elecciones generales de Costa Rica de 2026” (consultado 2026‑12‑02).",1,2,2,"El asistente menciona correctamente el nombre de la ganadora y proporciona información adicional, cumpliendo con la pregunta.",,1,buscar_conocimiento,buscar_conocimiento,1,0,1,2
+7,rag,¿Cuántos diputados obtuvo el partido Pueblo Soberano en las elecciones de Costa Rica de 2026?,"El Partido Pueblo Soberano obtuvo **31 diputados** en las elecciones generales de Costa Rica de 2026, lo que le dio la mayoría absoluta en la Asamblea Legislativa (se necesitan al menos 29 diputados para ello)【3】.",1,2,2,Respuesta correcta y completa.,,1,buscar_conocimiento,"buscar_conocimiento, buscar_conocimiento, buscar_conocimiento",1,0,1,4
+8,rag,¿Qué nombre adoptó el papa elegido en el cónclave de 2025?,"El papa elegido en el cónclave de 2025 adoptó el nombre de **León XIV**.  
+Fuente: fragmento del artículo “Cónclave de 2025” en Wikipedia, que indica que el cardenal Robert Francis Prevost fue elegido y tomó el nombre de León XIV.",1,2,2,El asistente responde correctamente el nombre adoptado y cubre la pregunta completa.,,1,buscar_conocimiento,buscar_conocimiento,1,0,1,2
+9,rag,¿En qué fecha ocurrió el apagón de la península ibérica de 2025?,"El apagón de la península ibérica ocurrió el **28 de abril de 2025**.  
+
+Fuente: Wikipedia – “Apagón en la península ibérica de 2025” (consultado 2026‑12‑02).",1,2,2,Respuesta correcta y completa.,,1,buscar_conocimiento,buscar_conocimiento,1,0,1,2
+10,rag + calculo,"En las elecciones de Costa Rica de 2026, ¿cuántos diputados obtuvo Pueblo Soberano y cuántos le faltaron para ocupar los 57 escaños de la Asamblea Legislativa?","En las elecciones generales de Costa Rica de 2026, el partido **Pueblo Soberano** consiguió **31 diputados**.  
+Para alcanzar los 57 escaños de la Asamblea Legislativa le faltaron **26 diputados** (57 – 31 = 26).  
+
+Fuente: Wikipedia – “Elecciones generales de Costa Rica de 2026”, sección que indica que Pueblo Soberano obtuvo 31 diputados.",1,2,2,Respuesta coincide con la referencia,,1,"buscar_conocimiento, calculadora","buscar_conocimiento, calculadora",1,0,1,3
+11,sin herramienta,¿Qué es un sistema operativo? Responde en una oración.,Un sistema operativo es el software que gestiona los recursos del hardware de una computadora y proporciona servicios básicos para que las aplicaciones puedan ejecutarse.,,2,2,Respuesta coincide en contenido y forma.,,1,,,1,0,1,1
+12,error de herramienta,Calcula 10 dividido entre 0 usando la calculadora.,"La operación **10 ÷ 0** no está definida en matemáticas. Cuando intentamos dividir por cero, el sistema devuelve un error de *ZeroDivisionError*, porque no existe un número que multiplicado por 0 dé 10. En términos prácticos, la división por cero es indefinida y no puede ser evaluada.",,2,2,El asistente responde correctamente y completa la información.,,1,calculadora,calculadora,1,1,1,2

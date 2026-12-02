@@ -1,0 +1,83 @@
+Caso 1/12: ¿Cuánto es 37 * 18 + 24?
+Caso 2/12: Calcula la raíz cuadrada de 2025.
+Caso 3/12: ¿Cuánto es el 15 % de 2340?
+Caso 4/12: ¿Cuántos días faltan para el 31 de diciembre? Multiplica esa cantidad por 24.
+Caso 5/12: Lee el archivo notas.txt y dime cómo se llama el personaje principal.
+Caso 6/12: ¿Quién ganó las elecciones presidenciales de Costa Rica de 2026?
+Caso 7/12: ¿Cuántos diputados obtuvo el partido Pueblo Soberano en las elecciones de Costa Rica de 2026?
+Caso 8/12: ¿Qué nombre adoptó el papa elegido en el cónclave de 2025?
+Caso 9/12: ¿En qué fecha ocurrió el apagón de la península ibérica de 2025?
+Caso 10/12: En las elecciones de Costa Rica de 2026, ¿cuántos diputados obtuvo Pueblo Soberano y cuántos le faltaron para ocupar los 57 escaños de la Asamblea Legislativa?
+Caso 11/12: ¿Qué es un sistema operativo? Responde en una oración.
+Caso 12/12: Calcula 10 dividido entre 0 usando la calculadora.
+
+======================================================================
+RESULTADOS POR CASO
+======================================================================
+
+[ 1] calculo              correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: calculadora
+     Juez: Respuesta correcta y completa.
+
+[ 2] calculo              correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: calculadora
+     Juez: El asistente responde correctamente y completa la pregunta.
+
+[ 3] calculo              correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: calculadora
+     Juez: El asistente responde correctamente y completa la pregunta.
+
+[ 4] fecha + calculo      correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=3 errores=0
+     Herramientas usadas: calculadora, fecha_hora
+     Juez: Respuesta coincide y completa.
+
+[ 5] archivo              correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: leer_archivo
+     Juez: Respuesta correcta y completa.
+
+[ 6] rag                  correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: buscar_conocimiento
+     Juez: El asistente menciona correctamente el nombre de la ganadora y proporciona información adicional, cumpliendo con la pregunta.
+
+[ 7] rag                  correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=4 errores=0
+     Herramientas usadas: buscar_conocimiento, buscar_conocimiento, buscar_conocimiento
+     Juez: Respuesta correcta y completa.
+
+[ 8] rag                  correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: buscar_conocimiento
+     Juez: El asistente responde correctamente el nombre adoptado y cubre la pregunta completa.
+
+[ 9] rag                  correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=2 errores=0
+     Herramientas usadas: buscar_conocimiento
+     Juez: Respuesta correcta y completa.
+
+[10] rag + calculo        correcto=1 exacta=1 juez=2/2 trayectoria=1 pasos=3 errores=0
+     Herramientas usadas: buscar_conocimiento, calculadora
+     Juez: Respuesta coincide con la referencia
+
+[11] sin herramienta      correcto=1 exacta=- juez=2/2 trayectoria=1 pasos=1 errores=0
+     Herramientas usadas: ninguna
+     Juez: Respuesta coincide en contenido y forma.
+
+[12] error de herramienta correcto=1 exacta=- juez=2/2 trayectoria=1 pasos=2 errores=1
+     Herramientas usadas: calculadora
+     Juez: El asistente responde correctamente y completa la información.
+
+======================================================================
+METRICAS AGREGADAS
+======================================================================
+
+Resultado final
+  Casos: 12
+  Exactitud global: 100.0%
+  Verificacion exacta: 10/10 correctas
+  Juez - correccion media: 2 / 2
+  Juez - completitud media: 2 / 2
+  Errores del juez: 0
+  Acuerdo juez vs verificacion exacta: 10/10 (100.0%)
+
+Trayectoria
+  Trayectoria correcta: 100.0%
+  Herramientas correctas: 100.0%
+  Errores de herramienta: 1
+  Pasos medios: 2.25
