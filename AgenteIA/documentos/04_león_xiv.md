@@ -1,0 +1,6 @@
+# León XIV
+Fuente: https://es.wikipedia.org/wiki/Le%C3%B3n_XIV (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)
+
+León XIV (en latín: Leo PP. XIV, en italiano: Leone XIV, en inglés: Leo XIV), de nombre secular Robert Francis Prevost (Chicago, 14 de septiembre de 1955), es el 267.º papa de la Iglesia católica y noveno soberano de la Ciudad del Vaticano desde el 8 de mayo de 2025.
+
+Religioso agustino, pasó los inicios de su carrera clerical en su ciudad natal al servicio de su orden, hasta que fue ordenado sacerdote en 1982 y enviado a Perú como misionero, donde sirvió en las ciudades de Piura, Chulucanas, Trujillo y Chiclayo de 1985 a 1986 y de 1988 a 1998, como vicario parroquial, funcionario diocesano, profesor de seminario y administrador parroquial. En 1987 obtuvo un doctorado en derecho canónico (JCD) de la Universidad Pontificia de Santo Tomás de Aquino en Roma. Posteriormente, fue elegido prior general de los agustinos, cargo que ocupó de 2001 a 2013. El papa Francisco lo nombró obispo de Chiclayo a su regreso a Perú en 2015, año en el que también adquirió la nacionalidad de ese país. Ocupó ese cargo de 2015 a 2023, cuando fue nombrado prefecto del Dicasterio para los Obispos y, también, presidente de la Pontificia Comisión para América Latina, desempeñando estos cargos hasta abril de 2025. Fue ordenado cardenal en septiembre de 2023.

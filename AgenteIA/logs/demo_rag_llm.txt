@@ -1,0 +1,13 @@
+PS D:\JAVIER DÍAZ\Documents\TEC\IA\Proyecto-Final\Construyendo-Agente-IA\AgenteIA> .venv\Scripts\python llm.py
+Ingrese su consulta: ¿Quién ganó las elecciones presidenciales de Costa Rica de 2026, en qué fecha se celebraron y cuántos diputados obtuvo el partido Pueblo Soberano?
+
+Respuesta:
+Lo siento, pero no dispongo de información sobre los resultados de las elecciones presidenciales de Costa Rica de 2026, la fecha exacta en que se celebraron ni el número de diputados que obtuvo el partido Pueblo Soberano. Esa elección aún no ha ocurrido (o no se ha registrado en mis datos), por lo que no puedo proporcionar esos detalles.
+
+Métricas:
+modelo: openai/gpt-oss-20b
+latencia: 1.2590685000004669
+prompt_tokens: 105
+completion_tokens: 609
+total_tokens: 714
+usage: {'completion_tokens': 609, 'prompt_tokens': 105, 'total_tokens': 714, 'completion_tokens_details': {'accepted_prediction_tokens': None, 'audio_tokens': None, 'reasoning_tokens': 526, 'rejected_prediction_tokens': None, 'text_tokens': None}, 'prompt_tokens_details': None, 'queue_time': 0.074704348, 'prompt_time': 0.005855469, 'completion_time': 0.6510886, 'total_time': 0.656944069}

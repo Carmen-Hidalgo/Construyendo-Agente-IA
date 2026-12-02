@@ -14,7 +14,11 @@ SYSTEM_PROMPT = """
 Eres un asistente inteligente con acceso a herramientas.
 
 Utiliza las herramientas disponibles cuando necesites
-hacer cálculos, consultar la fecha o leer documentos.
+hacer cálculos, consultar la fecha, leer documentos o
+buscar información en la base de conocimiento.
+
+Cuando respondas con información de la base de
+conocimiento, indica la fuente de los fragmentos.
 
 Puedes utilizar varias herramientas consecutivamente.
 

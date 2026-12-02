@@ -1,0 +1,54 @@
+PS D:\JAVIER DÍAZ\Documents\TEC\IA\Proyecto-Final\Construyendo-Agente-IA\AgenteIA> .venv\Scripts\python main.py
+Agente de IA
+Escribe 'salir' para terminar.
+
+Usuario: ¿Quién ganó las elecciones presidenciales de Costa Rica de 2026, en qué fecha se celebraron y cuántos diputados obtuvo el partido Pueblo Soberano?
+Loading weights: 100%|████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 3171.54it/s]
+
+============================================================
+
+Iteración: 1
+Tokens: 872
+Latencia: 1.2135809000001245
+Herramienta: buscar_conocimiento
+Argumentos: {'consulta': 'elecciones presidenciales de Costa Rica 2026 ganador, fecha, diputados Pueblo Soberano'}
+Observación: {'status': 'ok', 'resultado': [{'posicion': 1, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#1', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.8734, 'texto': 'Las elecciones generales de Costa Rica de 2026 se celebraron el 1 de febrero de 2026, conforme a lo establecido en la vigente Constitución Política de Costa Rica de 1949. En ellas, se eligieron al presidente, a dos vicepresidentes y a los 57 diputados que integran la Asamblea Legislativa.'}, {'posicion': 2, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#2', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.8615, 'texto': 'Estas elecciones representaron los decimonovenos comicios de este tipo realizados en el país desde la entrada en vigor de la Constitución de 1949.'}, {'posicion': 3, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#3', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.7544, 'texto': 'Los resultados de la jornada electoral se empezaron a emitir por el TSE a las 20:45 (UTC-06:00), los cuales definieron que Laura Fernández Delgado superó ampliamente el umbral del 40%, convirtiéndose así en la segunda presidenta electa sin necesidad de segunda vuelta, escenarioos 57 diputados que integran la Asamblea Legislativa.'}, {'posicion': 2, 'id': '02_laura_fernández_delgado.md#1', 'titulo': 'Laura Fernández Delgado', 'url': 'https://es.wikipedia.org/wiki/Laura_Fern%C3%A1ndez_Delgado (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.6476, 'texto': 'Laura Virginia Fernández Delgado (Puntarenas, 4 de julio de 1986) es una política y Politóloga costarricense. Es la actual presidenta de la República de Costa Rica desde el 8 de mayo de 2026 por el Partido Pueblo Soberano, tras su victoria en las elecciones generales de 2026.'}, {'posicion': 3, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#2', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.6334, 'texto': 'Estas elecciones representaron los decimonovenos comicios de este tipo realizados en el país desde la entrada en vigor de la Constitución de 1949.'}]}
+
+Iteración: 3
+Tokens: 1826
+Latencia: 0.6727505999997447
+Herramienta: buscar_conocimiento
+Argumentos: {'consulta': 'Pueblo Soberano obtuvo diputados 2026 Asamblea Legislativa'}
+Observación: {'status': 'ok', 'resultado': [{'posicion': 1, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#4', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.6704, 'texto': 'Además, el partido Pueblo Soberano obtuvo 31 diputados, siendo la primera vez desde 1990 en donde un partido político obtiene la mayoría absoluta en la Asamblea Legislativa (se ocupa un mínimo de 29 diputaciones), y la fracción legislativa más grande desde las elecciones de 1982.'}, {'posicion': 2, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#2', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.5364, 'texto': 'Estas elecciones representaron los decimonovenos comicios de este tipo realizados en el país desde la entrada en vigor de la Constitución de 1949.'}, {'posicion': 3, 'id': '01_elecciones_generales_de_costa_rica_de_2026.md#1', 'titulo': 'Elecciones generales de Costa Rica de 2026', 'url': 'https://es.wikipedia.org/wiki/Elecciones_generales_de_Costa_Rica_de_2026 (Wikipedia, CC BY-SA 4.0, consultado 2026-12-02)', 'similitud': 0.5106, 'texto': 'Las elecciones generales de Costa Rica de 2026 se celebraron el 1 de febrero de 2026, conforme a lo establecido en la vigente Constitución Política de Costa Rica de 1949. En ellas, se eligieron al presidente, a dos vicepresidentes y a los 57 diputados que integran la Asamblea Legislativa.'}]}
+
+Iteración: 4
+Tokens: 2530
+Latencia: 0.7582046999996237
+
+Respuesta final:
+**Resultados de las elecciones generales de Costa Rica 2026**
+
+| Pregunta | Respuesta | Fuente |
+Iteración: 4
+Tokens: 2530
+Latencia: 0.7582046999996237
+
+Iteración: 4
+Tokens: 2530
+Latencia: 0.7582046999996237
+
+Respuesta final:
+**Resultados de las elecciones generales de Costa Rica 2026**
+
+| Pregunta | Respuesta | Fuente |
+| **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual presidenta de la República de Costa Rica desde el 8 de mayo de 2026 por el Partido Pueblo Soberano, tras su victoria en las elecci| **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual | **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual presidenta de la República de Costa Rica desde el 8 de mayo de 2026 por el Partido Pueblo Sober| **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual presidenta de la República de Costa Rica desde el 8 de mayo de 2026 por el Partido Pueblo | **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual presidenta de la República de Costa Rica desde el 8 de mayo de 2026 por el Partido Pueblo Soberano, tras su victoria en las elecci| **Quién ganó la presidencia** | Laura Fernández Delgado (Partido Pueblo Soberano) | “Laura Virginia Fernández Delgado … es la actual presidenta de la Repúblic| **Quién ganó la prestución Política de Costa Rica de 1949.” (Wikipedia, 2026‑12‑02) |
+| **Diputados obtenidos por Pueblo Soberano** | 31 diputados | “El partido Pueblo Soberano obtuvo 31 diputados, siendo la primera vez desde 1990 en donde un partido político obtiene la mayoría absoluta en la Asamblea Legislativa.” (Wikipedia, 2026‑12‑02) |
+
+En resumen, Laura Fernández Delgado ganó la presidencia el 1 de febrero de 2026 y su partido, Pueblo Soberano, consiguió 31 diputados en la Asamblea Legislativa.
+
+Métricas:
+Pasos: 4
+Tokens: 6447
+Latencia: 23.538 segundos
+Motivo de parada: respuesta_final
+============================================================

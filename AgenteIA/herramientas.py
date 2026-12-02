@@ -132,6 +132,20 @@ def leer_archivo(ruta):
     return archivo.read_text(encoding="utf-8")
 
 # ==========================================
+# BÚSQUEDA EN LA BASE DE CONOCIMIENTO (RAG)
+# ==========================================
+
+K_FRAGMENTOS = 3  # cantidad de fragmentos recuperados (top-k)
+
+def buscar_conocimiento(consulta):
+
+    # Importación diferida: el modelo de embeddings solo
+    # se carga si el agente decide usar esta herramienta.
+    from rag import buscar
+
+    return buscar(consulta, k=K_FRAGMENTOS)
+
+# ==========================================
 # REGISTRO DE HERRAMIENTAS
 # ==========================================
 
@@ -215,6 +229,35 @@ registrar_herramienta(
         "additionalProperties": False
     },
     funcion=leer_archivo
+)
+
+registrar_herramienta(
+    nombre="buscar_conocimiento",
+    descripcion=(
+        "Busca en la base de conocimiento local, formada por "
+        "artículos de Wikipedia sobre eventos recientes (elecciones "
+        "de Costa Rica 2026, cónclave de 2025 y papa León XIV, "
+        "apagón ibérico de 2025, DeepSeek) y sobre inteligencia "
+        "artificial (RAG, agentes, LLM, ingeniería de instrucciones). "
+        "Devuelve los fragmentos más relevantes con su fuente. "
+        "Utilízala siempre que la pregunta trate sobre estos temas "
+        "o sobre hechos posteriores a tu fecha de corte."
+    ),
+    parametros={
+        "type": "object",
+        "properties": {
+            "consulta": {
+                "type": "string",
+                "description": (
+                    "Pregunta o palabras clave a buscar. "
+                    "Ejemplo: causa del apagón ibérico de 2025"
+                )
+            }
+        },
+        "required": ["consulta"],
+        "additionalProperties": False
+    },
+    funcion=buscar_conocimiento
 )
 
 def obtener_esquemas():
