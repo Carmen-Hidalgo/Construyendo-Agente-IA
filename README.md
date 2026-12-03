@@ -37,6 +37,10 @@ La inferencia se realiza remotamente en Groq. No se requiere una GPU local para 
 
    Los módulos de las preguntas 1 a 7 requieren `openai`, `python-dotenv` y `jsonschema`.
 
+   Desde la pregunta 8 también se requieren `numpy` y `sentence-transformers`, que se usan en el RAG. La primera vez que se construye el índice se descarga el modelo de *embeddings* `paraphrase-multilingual-MiniLM-L12-v2` (unos 470 MB), que después corre de forma local.
+
+   En Windows, el entorno virtual se activa con `.venv\Scripts\activate` (o se usa directamente `.venv\Scripts\python`).
+
 ## Configuración de Groq
 
 Obtener una API key en [Groq Console](https://console.groq.com/keys). Crear un archivo `.env` junto a `llm.py` con el siguiente contenido:
@@ -68,8 +72,14 @@ python -c 'from llm import client; print("\n".join(m.id for m in client.models.l
 | `main.py`          | Interfaz de terminal y demostraciones del agente.                                                   |
 | `prompting.py`     | Comparación de estrategias de prompting y razonamiento.                                             |
 | `sensibilidad.py`  | Experimento de sensibilidad a la descripción de herramientas y la temperatura.                      |
+| `rag.py`           | Indexación de los documentos, *embeddings* y búsqueda por similitud coseno (RAG).                   |
+| `evaluacion.py`    | Arnés de evaluación automática: verificación exacta, LLM como juez y trayectoria.                   |
+| `documentos/`      | Base de conocimiento: diez artículos de Wikipedia en español (CC BY-SA 4.0).                        |
+| `indice/`          | Índice del RAG. Se genera automáticamente y no se sube al repositorio.                              |
 | `requirements.txt` | Dependencias de Python.                                                                             |
 | `logs/`            | Resultados experimentales y trazas JSONL.                                                           |
+
+Además, desde la pregunta 9 `agente.py` incluye memoria de corto plazo con compactación del historial y, desde la pregunta 12, las defensas contra inyección de *prompts*. La herramienta `buscar_conocimiento(consulta)` se agregó en `herramientas.py`.
 
 ## Ejecución
 
@@ -147,6 +157,37 @@ Se comparan tres variantes de descripción y temperatura sobre tres consultas, c
 
 Los resultados se guardan en `logs/sensibilidad.csv`, además de las trazas individuales.
 
+### 7. Probar la búsqueda del RAG
+
+```bash
+python rag.py
+```
+
+Construye el índice (o lo carga si ya existe y los documentos no cambiaron) y permite escribir consultas para ver los tres fragmentos más parecidos y su similitud. Dejar la consulta vacía para salir. El índice se reconstruye automáticamente si se modifica algún documento de `documentos/`.
+
+### 8. Usar el agente con RAG y memoria
+
+El modo interactivo (`python main.py`) ya incluye la herramienta `buscar_conocimiento` y conserva el historial entre turnos. Ejemplos:
+
+- ¿Quién ganó las elecciones presidenciales de Costa Rica de 2026 y cuántos diputados obtuvo Pueblo Soberano?
+- Calcula 37 * 18 + 24.
+- ¿y cuánto es eso por 12?
+
+Cuando el historial supera unos 1500 tokens estimados, los turnos viejos se resumen automáticamente y la compactación aparece en la salida.
+
+Si el agente intenta leer un archivo que el usuario no nombró en la conversación, el programa pide aprobación (`s/n`) antes de leerlo.
+
+### 9. Ejecutar la evaluación automática
+
+```bash
+mkdir -p logs
+python -u evaluacion.py | tee logs/evaluacion_resumen.txt
+```
+
+Se ejecutan 12 casos de prueba. Cada respuesta se revisa con verificación exacta (números o palabras clave), con un LLM como juez (corrección y completitud de 0 a 2) y con la trayectoria tomada de la traza (herramientas usadas, errores y pasos). Entre casos hay una pausa de 20 segundos para no superar el límite de Groq, así que la ejecución tarda unos cinco minutos.
+
+Los resultados se guardan en `logs/evaluacion.csv`.
+
 ## Archivos de resultados
 
 | Archivo                         | Contenido                                |
@@ -157,6 +198,14 @@ Los resultados se guardan en `logs/sensibilidad.csv`, además de las trazas indi
 | `logs/prompting_resumen.txt`    | Resumen del experimento de prompting.    |
 | `logs/sensibilidad.csv`         | Resultados individuales de sensibilidad. |
 | `logs/sensibilidad_resumen.txt` | Resumen del experimento de sensibilidad. |
+| `logs/demo_rag_llm.txt`         | Consulta sin RAG (pregunta 8).           |
+| `logs/demo_rag_main.txt`        | Consulta con RAG (pregunta 8).           |
+| `logs/demo_memoria*.txt`        | Pruebas de memoria y compactación (pregunta 9). |
+| `logs/evaluacion.csv`           | Resultados individuales de la evaluación (pregunta 11). |
+| `logs/evaluacion_resumen.txt`   | Resumen de la evaluación (pregunta 11).  |
+| `logs/inyeccion_*.txt`, `.csv`  | Ataque de inyección y defensas, cinco corridas por modo (pregunta 12). |
+
+Los archivos de la pregunta 12 son el registro de las pruebas. El script del ataque, el documento envenenado y el archivo privado ficticio se eliminaron después de medir los resultados; las defensas quedaron en `agente.py` y `main.py`.
 
 Para visualizar una traza JSONL:
 
